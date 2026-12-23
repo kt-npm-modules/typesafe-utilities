@@ -1,5 +1,14 @@
 # @ktarmyshov/typesafe-utilities
 
+## 1.0.7
+
+### Patch Changes
+
+- 9ae3244: dependabot: dependency updates for PR #135
+- e323489: dependabot: dependency updates for PR #137
+- b2fb8e7: dependabot: dependency updates for PR #138
+- e1cc80e: dependabot: dependency updates for PR #139
+
 ## 1.0.6
 
 ### Patch Changes
